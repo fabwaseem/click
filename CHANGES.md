@@ -15,6 +15,9 @@ Unreleased
 - Error messages and deprecation warnings name an option by its spec instead of
   its internal name, so they read `The option '--my-option' is deprecated.` where
   they read `The option 'my_option' is deprecated.` before. {pr}`3877`
+- Error messages for an option with `show_envvar=True` name the environment
+  variable derived from `auto_envvar_prefix`, matching the help text.
+  {issue}`3914`
 - {attr}`Parameter.human_readable_name` is deprecated and will be removed in
   Click 9.0. Use {attr}`Parameter.spec` instead. It returned the internal name
   for options, so its value changes from `my_option` to `--my-option`. Click no
